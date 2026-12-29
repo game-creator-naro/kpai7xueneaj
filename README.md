@@ -1,4 +1,4 @@
-# 無題のゲーム
+# シール、ぜんぶはがす
 
 ▶ 遊ぶ: https://gcn-play.com/play/kpai7xueneaj
 （このゲームが公開されていない間、上の URL は開けません）
