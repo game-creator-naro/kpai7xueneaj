@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "gameId": "kpai7xueneaj",
+  "title": "シール、ぜんぶはがす",
+  "versionId": "8d5a1895-f765-458c-9220-dc7e51ed0dfa",
+  "snapshotAt": "2026-12-29T04:59:16.975Z",
+  "playUrl": "https://gcn-play.com/play/kpai7xueneaj",
+  "files": [
+    {
+      "path": "README.md",
+      "mime": "text/markdown; charset=utf-8",
+      "bytes": 1880,
+      "sha256": "8a48dedf8ded16d9f3f19e17bb2f6e1354a54099200e5266e94fa304e004bb5a"
+    },
+    {
+      "path": "index.html",
+      "mime": "text/html; charset=utf-8",
+      "bytes": 5581529,
+      "sha256": "91f6b6be47338c8df725c5ae59ba6f478d6a895f6210facfa4395330b1baabfa"
+    },
+    {
+      "path": "assets/images/apple.png",
+      "mime": "image/png",
+      "bytes": 466582,
+      "sha256": "9927bc8a4f4afa660d0b17afb4bbea8222ce7fa7eb286932b4ebb0bc785bf761"
+    },
+    {
+      "path": "assets/images/book.png",
+      "mime": "image/png",
+      "bytes": 361284,
+      "sha256": "5e6e2ac3780c03f1223511f539e90342979e7b09ae98d8bbfa825c4d3f0c8250"
+    },
+    {
+      "path": "assets/images/box.png",
+      "mime": "image/png",
+      "bytes": 298351,
+      "sha256": "b2385d33358fd6f9f6a82408abed2568318feaa8b7aec6067f5cc2caeac1c27e"
+    },
+    {
+      "path": "assets/images/jar.png",
+      "mime": "image/png",
+      "bytes": 455814,
+      "sha256": "604ce57373cef590f5603a39959cfc81bfa8232ee73ead5a9bd2912b2b0b4ca7"
+    },
+    {
+      "path": "assets/images/screen.png",
+      "mime": "image/png",
+      "bytes": 293742,
+      "sha256": "28d93406892f5ef23a4cb3e23d379dbd6e34c6bc0769645759cd44213ff72e0f"
+    },
+    {
+      "path": "assets/images/tin.png",
+      "mime": "image/png",
+      "bytes": 405895,
+      "sha256": "5bba743e260f3e3fafe73505a35d15c7c49d0a3a37d53e5f9a54d3cbeb0ddbaa"
+    },
+    {
+      "path": "assets/music/desk.wav",
+      "mime": "audio/wav",
+      "bytes": 1323044,
+      "sha256": "e0415c7a97003ca37eea6284c1efd5f6ea43651a531f833add23537f106790b9"
+    },
+    {
+      "path": "assets/sfx/peel.wav",
+      "mime": "audio/wav",
+      "bytes": 176478,
+      "sha256": "bd393e3a9930088745a235b70895499a6d18e14d7384276ca38efb1c46ada5bf"
+    },
+    {
+      "path": "assets/sfx/pop.wav",
+      "mime": "audio/wav",
+      "bytes": 176478,
+      "sha256": "5e8732ff60eb3dd443d31edccec19f438450b86ea232578453a1b54e9733c0e6"
+    },
+    {
+      "path": "assets/sfx/rip.wav",
+      "mime": "audio/wav",
+      "bytes": 176478,
+      "sha256": "c98dfef66fde8e4c480c70596144cbdcf434d34258f62c9bd3c788422496b411"
+    }
+  ],
+  "skipped": []
+}
